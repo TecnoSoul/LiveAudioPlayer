@@ -1,18 +1,22 @@
 # Changelog
 
+One version covers the app, the packages and the WordPress plugin.
+
 ## Unreleased
+
+## 1.1.0 — 2026-12-23
 
 ### Added
 - `packages/core`: framework-free live stream player with reconnection and one-at-a-time playback.
 - `packages/web-component`: `<live-audio-player>` custom element.
-- `wordpress/live-audio-player`: WordPress plugin 0.1.0 with the `[live_audio_player]` shortcode.
-- Tests (`npm test`) and npm workspaces.
-
-### Fixed
-- Core and WordPress plugin 0.1.1: pausing from outside the page during a drop cancels the reconnection. Before, the radio came back by itself.
+- `wordpress/live-audio-player`: WordPress plugin with the `[live_audio_player]` shortcode. Replaces the 0.1.x test builds.
+- Tests (`npm test`), npm workspaces and `npm run set-version`.
+- `ROADMAP.md` and `docs/`.
 
 ### Changed
+- Development requires Node 22 or 24. Node 16, 18 and 20 are past their end of life.
 - App: `@mediagrid/capacitor-native-audio` pinned to 2.2.0. The `^2.2.0` range had resolved to 2.3.x, which has a regression on Android.
+- README split: app and WordPress docs moved to `docs/`.
 
 ## 1.0.1 — 2026-11-19
 
