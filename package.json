@@ -18,7 +18,7 @@
     "build": "quasar build"
   },
   "dependencies": {
-    "@mediagrid/capacitor-native-audio": "^2.2.0",
+    "@mediagrid/capacitor-native-audio": "2.2.0",
     "@quasar/extras": "^1.16.4",
     "pinia": "^2.2.2",
     "quasar": "^2.16.0",

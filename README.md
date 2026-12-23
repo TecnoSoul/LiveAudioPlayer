@@ -119,6 +119,21 @@ Install the zip from Plugins → Add New → Upload, then use one shortcode per 
 
 MediaCP streams (`/stream/<slug>`) also show the current track.
 
+The stream URL is visible in the page source: do not use the shortcode for private or premium streams.
+
+### Known limits
+
+- Chrome on Android does not reconnect while the screen is off. Unattended playback on a phone needs a native app.
+- A stream that fails from the first play is retried 3 times and then shows an error. Once it has sounded, it is retried until stopped.
+
+### Testing with a fake live stream
+
+An MP3 with a Xing/Info header looks finite to the browser. Strip it before serving the file in a loop:
+
+```bash
+ffmpeg -i in.mp3 -write_xing 0 -id3v2_version 0 -map_metadata -1 out.mp3
+```
+
 ### Any other site
 
 ```html
