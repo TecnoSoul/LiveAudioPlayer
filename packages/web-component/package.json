@@ -1,6 +1,6 @@
 {
   "name": "@tecnosoul/live-audio-player",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "<live-audio-player> custom element for live audio streams",
   "license": "MIT",
   "private": true,
@@ -10,7 +10,7 @@
     "build": "node build.js"
   },
   "dependencies": {
-    "@tecnosoul/live-audio-core": "1.1.0"
+    "@tecnosoul/live-audio-core": "2.0.0"
   },
   "devDependencies": {
     "esbuild": "^0.25.0"

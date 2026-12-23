@@ -4,7 +4,9 @@ One version covers the app, the packages and the WordPress plugin.
 
 ## Unreleased
 
-## 1.1.0 — 2026-12-23
+## 2.0.0 — 2026-12-23
+
+New direction: from a single Quasar app to a live stream player that can be reused in other projects. The app is now one of its forms, next to a framework-free core, a custom element and a WordPress plugin. Nothing changes for people who use the app.
 
 ### Added
 - `packages/core`: framework-free live stream player with reconnection and one-at-a-time playback.
