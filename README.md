@@ -49,9 +49,9 @@ ffmpeg -i in.mp3 -write_xing 0 -id3v2_version 0 -map_metadata -1 out.mp3
 
 The app, the packages and the plugin share one version. To release:
 
-1. `npm run set-version 1.2.0` updates every file that holds it.
+1. `npm run set-version 2.1.0` updates every file that holds it.
 2. Move the `Unreleased` notes in the changelog under the new version.
-3. `npm run pack:wp`, merge, tag `v1.2.0` and attach the zip to the GitHub release.
+3. `npm run pack:wp`, merge, tag `v2.1.0` and attach the zip to the GitHub release.
 
 ## License
 

@@ -3,7 +3,7 @@
  * Plugin Name: LiveAudioPlayer
  * Plugin URI: https://github.com/TecnoSoul/LiveAudioPlayer
  * Description: Live audio stream player. Plays one stream at a time and reconnects by itself. Usage: [live_audio_player stream_url="https://..." station_name="My Radio"]
- * Version: 1.1.0
+ * Version: 2.0.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: TecnoSoul
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const LIVE_AUDIO_PLAYER_VERSION = '1.1.0';
+const LIVE_AUDIO_PLAYER_VERSION = '2.0.0';
 
 /**
  * Loaded on every page on purpose: page builders that cache a widget's HTML

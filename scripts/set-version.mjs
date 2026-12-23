@@ -1,5 +1,5 @@
 // One version for the whole repo: app, packages and WordPress plugin.
-// Usage: npm run set-version 1.2.0
+// Usage: npm run set-version 2.1.0
 import { readFileSync, writeFileSync } from 'node:fs'
 import { execSync } from 'node:child_process'
 

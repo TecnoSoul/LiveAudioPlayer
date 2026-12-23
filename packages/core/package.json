@@ -1,6 +1,6 @@
 {
   "name": "@tecnosoul/live-audio-core",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Framework-free live audio stream player: reconnection and one-at-a-time playback",
   "license": "MIT",
   "private": true,
