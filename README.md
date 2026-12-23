@@ -81,6 +81,51 @@ npx cap open android
 - **Native**: the plugin is lazy-loaded; one player instance (`audioId: "radioStream"`) is destroyed and recreated on every station change. State follows plugin events (`onPlaybackStatusChange`, `onAudioReady`).
 - **Browser**: one `Audio` element per station; the previous one is released on switch and its events are ignored.
 
+## Reusable player
+
+Besides the app, this repo holds the player as reusable pieces:
+
+| Path | What it is |
+| --- | --- |
+| `packages/core` | Framework-free `LivePlayer`: one stream at a time (page and tabs), unlimited reconnection with backoff, stall detection |
+| `packages/web-component` | `<live-audio-player>` custom element built on the core |
+| `wordpress/live-audio-player` | WordPress plugin: a shortcode around the custom element |
+
+The app still uses its own `radio.js`; moving its browser playback to `packages/core` is the next step.
+
+```bash
+npm test           # Node 20+
+npm run build:wp   # regenerates wordpress/live-audio-player/assets/live-audio-player.js
+npm run pack:wp    # same, plus an installable dist/live-audio-player.zip
+```
+
+The generated asset is committed: run `build:wp` after changing `packages/`.
+
+### WordPress
+
+Install the zip from Plugins → Add New → Upload, then use one shortcode per station (in Elementor, a Shortcode widget):
+
+```
+[live_audio_player stream_url="https://host:port/mount" station_name="My Radio"]
+```
+
+| Attribute | |
+| --- | --- |
+| `stream_url` | Required. Use `https`: browsers block `http` audio on secure pages |
+| `station_name` | Name shown and read by screen readers |
+| `station_image` | Logo URL |
+| `accent_color` | Any CSS color. Default `#4c365a` |
+| `theme` | `light` (default) or `dark` |
+
+MediaCP streams (`/stream/<slug>`) also show the current track.
+
+### Any other site
+
+```html
+<script src="live-audio-player.js" defer></script>
+<live-audio-player stream-url="https://host:port/mount" station-name="My Radio"></live-audio-player>
+```
+
 ## License
 
-See [LICENSE](LICENSE).
+The app is GPL-3.0, see [LICENSE](LICENSE). `packages/` and `wordpress/live-audio-player/` are MIT, see the `LICENSE` file in each one.

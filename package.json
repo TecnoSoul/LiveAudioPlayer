@@ -5,10 +5,15 @@
   "productName": "TecnoSoul Live Audio Player",
   "author": "matias-tecnosoul <matias@tecnosoul.com.ar>",
   "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "lint": "eslint --ext .js,.vue ./",
     "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
-    "test": "echo \"No test specified\" && exit 0",
+    "test": "node --test packages/core/test/*.test.js packages/web-component/test/*.test.js",
+    "build:wp": "npm run build -w @tecnosoul/live-audio-player",
+    "pack:wp": "npm run build:wp && mkdir -p dist && rm -f dist/live-audio-player.zip && cd wordpress && zip -qr ../dist/live-audio-player.zip live-audio-player",
     "dev": "quasar dev",
     "build": "quasar build"
   },

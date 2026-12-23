@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- `packages/core`: framework-free live stream player with reconnection and one-at-a-time playback.
+- `packages/web-component`: `<live-audio-player>` custom element.
+- `wordpress/live-audio-player`: WordPress plugin 0.1.0 with the `[live_audio_player]` shortcode.
+- Tests (`npm test`) and npm workspaces. The app itself is unchanged.
+
 ## 1.0.1 — 2026-11-19
 
 Cleanup and fixes on top of 1.0.0.
