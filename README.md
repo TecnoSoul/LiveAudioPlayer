@@ -9,7 +9,7 @@ A player for live audio streams, in several forms: a web and Android app, a cust
 | `packages/web-component` | `<live-audio-player>`, built on the core | [Below](#use-it-on-any-site) |
 | `wordpress/live-audio-player` | Plugin with the `[live_audio_player]` shortcode | [docs/wordpress.md](docs/wordpress.md) |
 
-What changed: [CHANGELOG.md](CHANGELOG.md). What comes next: [ROADMAP.md](ROADMAP.md).
+What changed: [CHANGELOG.md](CHANGELOG.md). What comes next: [ROADMAP.md](ROADMAP.md). To collaborate: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Development
 
