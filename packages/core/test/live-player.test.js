@@ -171,6 +171,19 @@ test('an outside pause stops; the pause that precedes `ended` does not', () => {
   assert.equal(player.state, 'idle')
 })
 
+test('an outside pause during a drop cancels the reconnection', () => {
+  const { audio, player } = create()
+  player.play(URL_A)
+  audio.fire('playing')
+  audio.error = { code: 2 }
+  audio.fire('error')
+  audio.paused = true
+  audio.fire('pause')
+  mock.timers.tick(120000)
+  assert.equal(player.state, 'idle')
+  assert.equal(audio.loads.length, 1)
+})
+
 test('blocked autoplay goes back to idle instead of retrying', async () => {
   const { audio, player } = create()
   audio.playError = Object.assign(new Error(), { name: 'NotAllowedError' })

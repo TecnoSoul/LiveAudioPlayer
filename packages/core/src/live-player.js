@@ -171,9 +171,12 @@ export class LivePlayer extends EventTarget {
     })
 
     // Paused from outside (headphones, lock screen). Browsers also fire `pause`
-    // right before `ended`: that one is a drop, not a pause.
+    // right before `ended`: that one is a drop, not a pause. While reconnecting the
+    // element still holds the error of the drop, and a pause must count anyway.
     audio.addEventListener('pause', () => {
-      if (this.#wantsToPlay && audio.paused && !audio.ended && !audio.error) this.stop()
+      if (!this.#wantsToPlay || !audio.paused || audio.ended) return
+      if (audio.error && this.#state === 'playing') return
+      this.stop()
     })
 
     // A live stream never ends: `ended` means the server closed the connection

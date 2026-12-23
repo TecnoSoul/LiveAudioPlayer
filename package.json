@@ -1,6 +1,6 @@
 {
   "name": "ar.com.tecnosoul.audioplayer",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Multi live audio streams player app",
   "productName": "TecnoSoul Live Audio Player",
   "author": "matias-tecnosoul <matias@tecnosoul.com.ar>",
@@ -15,10 +15,11 @@
     "build:wp": "npm run build -w @tecnosoul/live-audio-player",
     "pack:wp": "npm run build:wp && mkdir -p dist && rm -f dist/live-audio-player.zip && cd wordpress && zip -qr ../dist/live-audio-player.zip live-audio-player",
     "dev": "quasar dev",
-    "build": "quasar build"
+    "build": "quasar build",
+    "set-version": "node scripts/set-version.mjs"
   },
   "dependencies": {
-    "@mediagrid/capacitor-native-audio": "^2.2.0",
+    "@mediagrid/capacitor-native-audio": "2.2.0",
     "@quasar/extras": "^1.16.4",
     "pinia": "^2.2.2",
     "quasar": "^2.16.0",
@@ -40,8 +41,7 @@
     "vite-plugin-checker": "^0.7.1"
   },
   "engines": {
-    "node": "^20 || ^18 || ^16",
-    "npm": ">= 6.13.4",
-    "yarn": ">= 1.21.1"
+    "node": "^22 || ^24",
+    "npm": ">=10"
   }
 }
