@@ -3,7 +3,7 @@
  * Plugin Name: TecnoSoul Radio Player
  * Plugin URI: https://github.com/TecnoSoul/tecnosoul-radio-player
  * Description: Live audio stream player. Plays one stream at a time and reconnects by itself. Usage: [tecnosoul_radio_player stream_url="https://..." station_name="My Radio"]
- * Version: 2.0.0
+ * Version: 2.1.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: TecnoSoul
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const TECNOSOUL_RADIO_PLAYER_VERSION = '2.0.0';
+const TECNOSOUL_RADIO_PLAYER_VERSION = '2.1.0';
 
 /**
  * Loaded on every page on purpose: page builders that cache a widget's HTML
