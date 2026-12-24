@@ -185,7 +185,7 @@ module.exports = configure(function (/* ctx */) {
       builder: {
         // https://www.electron.build/configuration/configuration
 
-        appId: "ar.com.tecnosoul.audioplayer",
+        appId: "com.example.radioplayer",
       },
     },
 

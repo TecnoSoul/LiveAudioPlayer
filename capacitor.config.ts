@@ -2,7 +2,7 @@
 import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'ar.com.tecnosoul.audioplayer',
+  appId: 'com.example.radioplayer', // Use your own before publishing: see docs/app.md
   appName: 'TecnoSoul Radio Player',
   webDir: 'dist/spa',
   server: {
