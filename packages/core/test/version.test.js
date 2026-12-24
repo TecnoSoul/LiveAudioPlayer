@@ -9,7 +9,7 @@ test('app, packages and WordPress plugin share one version', () => {
   for (const path of ['src-capacitor', 'packages/core', 'packages/web-component']) {
     assert.equal(JSON.parse(read(`${path}/package.json`)).version, version, path)
   }
-  const plugin = read('wordpress/live-audio-player/live-audio-player.php')
+  const plugin = read('wordpress/tecnosoul-radio-player/tecnosoul-radio-player.php')
   assert.equal(plugin.match(/^ \* Version: (.*)$/m)[1], version)
-  assert.equal(plugin.match(/LIVE_AUDIO_PLAYER_VERSION = '([^']*)'/)[1], version)
+  assert.equal(plugin.match(/TECNOSOUL_RADIO_PLAYER_VERSION = '([^']*)'/)[1], version)
 })

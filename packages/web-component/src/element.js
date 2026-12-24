@@ -1,4 +1,4 @@
-import { LivePlayer } from '@tecnosoul/live-audio-core'
+import { LivePlayer } from '@tecnosoul/radio-player-core'
 import { watchNowPlaying } from './now-playing.js'
 import { styles } from './styles.js'
 
@@ -26,10 +26,10 @@ function httpUrl(value) {
 }
 
 /**
- * <live-audio-player stream-url="…" station-name="…" station-image="…"
+ * <tecnosoul-radio-player stream-url="…" station-name="…" station-image="…"
  *                    accent-color="#4c365a" theme="light|dark">
  */
-export class LiveAudioPlayerElement extends HTMLElement {
+export class RadioPlayerElement extends HTMLElement {
   static observedAttributes = ['stream-url', 'station-name', 'station-image', 'accent-color']
 
   #player = new LivePlayer()

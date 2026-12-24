@@ -1,13 +1,34 @@
-# TecnoSoul Live Audio Player
+# TecnoSoul Radio Player
 
-A player for live audio streams, in several forms: a web and Android app, a custom element for any site and a WordPress plugin.
+One player, three platforms: an **app**, a **WordPress plugin** and an **HTML tag for any website**. For online radios, music channels and any other live audio stream.
 
-| Path | What it is | Docs |
-| --- | --- | --- |
-| `src/`, `src-capacitor/` | The app (Quasar, Vue 3, Capacitor) | [docs/app.md](docs/app.md) |
-| `packages/core` | `LivePlayer`, plain JavaScript: one stream at a time across the page and tabs, reconnection with backoff, stall detection | [Below](#use-it-on-any-site) |
-| `packages/web-component` | `<live-audio-player>`, built on the core | [Below](#use-it-on-any-site) |
-| `wordpress/live-audio-player` | Plugin with the `[live_audio_player]` shortcode | [docs/wordpress.md](docs/wordpress.md) |
+| Platform | What you get | Built with | Start here |
+| --- | --- | --- | --- |
+| **App** (web and Android) | Several stations, a detail page for each one, background playback on Android | Quasar, Vue 3, Capacitor | [docs/app.md](docs/app.md) |
+| **WordPress** | The `[tecnosoul_radio_player]` shortcode, also inside Elementor | PHP plugin, no dependencies | [docs/wordpress.md](docs/wordpress.md) |
+| **Any website** | The `<tecnosoul-radio-player>` tag, from a single JavaScript file | Web component, no framework | [Below](#use-it-on-any-site) |
+
+In WordPress and on websites, only one stream plays at a time, across the page and other tabs, and it reconnects by itself after a drop. The app does not reconnect yet: see the [roadmap](ROADMAP.md).
+
+Formerly LiveAudioPlayer. The old shortcode and tag [still work](docs/wordpress.md#coming-from-liveaudioplayer).
+
+## Use it on any site
+
+Serve [tecnosoul-radio-player.js](wordpress/tecnosoul-radio-player/assets/tecnosoul-radio-player.js), the same file the WordPress plugin uses:
+
+```html
+<script src="tecnosoul-radio-player.js" defer></script>
+<tecnosoul-radio-player stream-url="https://host:port/mount" station-name="My Radio"></tecnosoul-radio-player>
+```
+
+## What is in the repository
+
+| Path | What it is |
+| --- | --- |
+| `src/`, `src-capacitor/` | The app |
+| `packages/core` | `LivePlayer`, plain JavaScript: playback, reconnection with backoff, stall detection |
+| `packages/web-component` | `<tecnosoul-radio-player>`, built on the core |
+| `wordpress/tecnosoul-radio-player` | The WordPress plugin, which serves the web component |
 
 What changed: [CHANGELOG.md](CHANGELOG.md). What comes next: [ROADMAP.md](ROADMAP.md). To collaborate: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -23,19 +44,10 @@ npm run build      # the app, output in dist/spa
 npm test           # packages
 npm run lint
 npm run build:wp   # regenerates the JS that the WordPress plugin serves
-npm run pack:wp    # same, plus an installable dist/live-audio-player.zip
+npm run pack:wp    # same, plus an installable dist/tecnosoul-radio-player.zip
 ```
 
 The JS inside the plugin is committed: run `build:wp` after changing `packages/`.
-
-## Use it on any site
-
-Serve [live-audio-player.js](wordpress/live-audio-player/assets/live-audio-player.js), the same file the WordPress plugin uses:
-
-```html
-<script src="live-audio-player.js" defer></script>
-<live-audio-player stream-url="https://host:port/mount" station-name="My Radio"></live-audio-player>
-```
 
 ## Testing with a fake live stream
 
@@ -55,4 +67,4 @@ The app, the packages and the plugin share one version. To release:
 
 ## License
 
-The app is GPL-3.0, see [LICENSE](LICENSE). `packages/` and `wordpress/live-audio-player/` are MIT, see the `LICENSE` file in each one.
+The app is GPL-3.0, see [LICENSE](LICENSE). `packages/` and `wordpress/tecnosoul-radio-player/` are MIT, see the `LICENSE` file in each one.

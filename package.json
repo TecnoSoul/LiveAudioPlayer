@@ -2,7 +2,7 @@
   "name": "ar.com.tecnosoul.audioplayer",
   "version": "2.0.0",
   "description": "Multi live audio streams player app",
-  "productName": "TecnoSoul Live Audio Player",
+  "productName": "TecnoSoul Radio Player",
   "author": "matias-tecnosoul <matias@tecnosoul.com.ar>",
   "private": true,
   "workspaces": [
@@ -12,8 +12,8 @@
     "lint": "eslint --ext .js,.vue ./",
     "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
     "test": "node --test packages/core/test/*.test.js packages/web-component/test/*.test.js",
-    "build:wp": "npm run build -w @tecnosoul/live-audio-player",
-    "pack:wp": "npm run build:wp && mkdir -p dist && rm -f dist/live-audio-player.zip && cd wordpress && zip -qr ../dist/live-audio-player.zip live-audio-player",
+    "build:wp": "npm run build -w @tecnosoul/radio-player",
+    "pack:wp": "npm run build:wp && mkdir -p dist && rm -f dist/tecnosoul-radio-player.zip && cd wordpress && zip -qr ../dist/tecnosoul-radio-player.zip tecnosoul-radio-player",
     "dev": "quasar dev",
     "build": "quasar build",
     "set-version": "node scripts/set-version.mjs"
