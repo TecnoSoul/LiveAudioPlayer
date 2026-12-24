@@ -67,4 +67,4 @@ The app, the packages and the plugin share one version. To release:
 
 ## License
 
-The app is GPL-3.0, see [LICENSE](LICENSE). `packages/` and `wordpress/tecnosoul-radio-player/` are MIT, see the `LICENSE` file in each one.
+The app is GPL-3.0, see [LICENSE](LICENSE), with an [exception for application stores](LICENSE-EXCEPTION.md). `packages/` and `wordpress/tecnosoul-radio-player/` are MIT, see the `LICENSE` file in each one.

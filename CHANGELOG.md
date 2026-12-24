@@ -4,6 +4,9 @@ One version covers the app, the packages and the WordPress plugin.
 
 ## Unreleased
 
+### Changed
+- Licensing: the app (GPL-3.0) now has an [exception](LICENSE-EXCEPTION.md) that allows distributing it through application stores. The MIT folders name TecnoSoul as copyright holder.
+
 ## 2.1.0 — 2026-12-24
 
 ### Changed
