@@ -1,6 +1,6 @@
 # The app
 
-Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android or iOS app with native background playback. Android is the platform in use; the iOS build has not been tested yet.
+Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android or iOS app with native background playback.
 
 ## Features
 

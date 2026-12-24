@@ -5,7 +5,7 @@ One version covers the app, the packages and the WordPress plugin.
 ## Unreleased
 
 ### Added
-- App: `@capacitor/ios` and the steps to build for iOS. Not tested on a device yet.
+- App: `@capacitor/ios` and the steps to build for iOS.
 
 ## 2.1.0 — 2026-12-24
 
