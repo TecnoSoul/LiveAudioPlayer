@@ -1,12 +1,12 @@
 # The app
 
-Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android app with native background playback.
+Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android or iOS app with native background playback.
 
 ## Features
 
 - List of live radio stations with a detail page per station.
 - Persistent mini player (play / pause) available across all pages.
-- Native playback on Android (`@mediagrid/capacitor-native-audio`) with notification controls and background audio.
+- Native playback on Android and iOS (`@mediagrid/capacitor-native-audio`) with notification controls and background audio.
 - HTML5 `Audio` fallback when running in a browser.
 - Spanish UI, with "Nosotros" and "Contacto" pages.
 
@@ -16,7 +16,7 @@ Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app a
 | --- | --- |
 | UI | Quasar 2, Vue 3 |
 | State | Pinia (`src/stores/radio.js`) |
-| Native | Capacitor 7 (Android) |
+| Native | Capacitor 7 (Android, iOS) |
 | Build | `@quasar/app-vite` |
 
 ## Project structure
@@ -51,9 +51,11 @@ Stations are defined in the `stations` array in [src/stores/radio.js](../src/sto
 
 Static assets (logos in `public/images/`) are served from `public/`, which is tracked in git: commit your station logos and `images/logo-horiz-*.png` there.
 
-## Android (Capacitor)
+## Native apps (Capacitor)
 
-Before adding the platform, set your own `appId` and `appName` in [capacitor.config.ts](../capacitor.config.ts). `com.example.radioplayer` is a placeholder: Google Play rejects `com.example` ids, and the id cannot change once the app is published. If `android/` already exists, delete it and run `npx cap add android` again.
+Before adding a platform, set your own `appId` and `appName` in [capacitor.config.ts](../capacitor.config.ts). `com.example.radioplayer` is a placeholder: Google Play rejects `com.example` ids, and the id cannot change once the app is published. If `android/` or `ios/` already exists, delete it and add the platform again.
+
+### Android
 
 ```bash
 npm run build
@@ -61,6 +63,28 @@ npx cap add android      # first time only (android/ is gitignored)
 npx cap sync android
 npx cap open android
 ```
+
+### iOS
+
+Needs a Mac with Xcode and CocoaPods.
+
+```bash
+npm run build
+npx cap add ios          # first time only (ios/ is gitignored)
+npx cap sync ios
+npx cap open ios
+```
+
+For audio to keep playing in the background, add this to `ios/App/App/Info.plist` (or enable Background Modes → Audio in Xcode):
+
+```xml
+<key>UIBackgroundModes</key>
+<array>
+  <string>audio</string>
+</array>
+```
+
+Use `https` streams: iOS blocks plain `http` by default.
 
 ## Playback architecture
 
