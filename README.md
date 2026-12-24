@@ -4,7 +4,7 @@ One player, three platforms: an **app**, a **WordPress plugin** and an **HTML ta
 
 | Platform | What you get | Built with | Start here |
 | --- | --- | --- | --- |
-| **App** (web and Android) | Several stations, a detail page for each one, background playback on Android | Quasar, Vue 3, Capacitor | [docs/app.md](docs/app.md) |
+| **App** (web, Android and iOS) | Several stations, a detail page for each one, native background playback on phones | Quasar, Vue 3, Capacitor | [docs/app.md](docs/app.md) |
 | **WordPress** | The `[tecnosoul_radio_player]` shortcode, also inside Elementor | PHP plugin, no dependencies | [docs/wordpress.md](docs/wordpress.md) |
 | **Any website** | The `<tecnosoul-radio-player>` tag, from a single JavaScript file | Web component, no framework | [Below](#use-it-on-any-site) |
 

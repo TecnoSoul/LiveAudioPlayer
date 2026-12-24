@@ -18,6 +18,7 @@ node_modules
 /src-capacitor/node_modules
 
 android/
+ios/
 
 # Log files
 npm-debug.log*
