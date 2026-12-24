@@ -1,6 +1,6 @@
 {
   "name": "@tecnosoul/radio-player-core",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Framework-free live audio stream player: reconnection and one-at-a-time playback",
   "license": "MIT",
   "private": true,

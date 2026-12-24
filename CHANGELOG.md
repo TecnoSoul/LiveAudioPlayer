@@ -4,6 +4,8 @@ One version covers the app, the packages and the WordPress plugin.
 
 ## Unreleased
 
+## 2.1.0 — 2026-12-24
+
 ### Changed
 - The project is now called TecnoSoul Radio Player (formerly LiveAudioPlayer). The shortcode is `[tecnosoul_radio_player]` and the tag is `<tecnosoul-radio-player>`. The old ones still work.
 - WordPress: the plugin folder changed, so WordPress sees a new plugin. Install it and delete the old one; the shortcodes on your pages keep working.
