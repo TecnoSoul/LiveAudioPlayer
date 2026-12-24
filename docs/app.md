@@ -1,6 +1,6 @@
 # The app
 
-Multi-station player (`ar.com.tecnosoul.audioplayer`) built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android app with native background playback.
+Multi-station player built with Quasar, Pinia and Capacitor. Runs as a web app and as an Android app with native background playback.
 
 ## Features
 
@@ -52,6 +52,8 @@ Stations are defined in the `stations` array in [src/stores/radio.js](../src/sto
 Static assets (logos in `public/images/`) are served from `public/`, which is tracked in git: commit your station logos and `images/logo-horiz-*.png` there.
 
 ## Android (Capacitor)
+
+Before adding the platform, set your own `appId` and `appName` in [capacitor.config.ts](../capacitor.config.ts). `com.example.radioplayer` is a placeholder: Google Play rejects `com.example` ids, and the id cannot change once the app is published. If `android/` already exists, delete it and run `npx cap add android` again.
 
 ```bash
 npm run build

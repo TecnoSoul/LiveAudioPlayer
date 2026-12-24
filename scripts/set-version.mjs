@@ -24,17 +24,17 @@ for (const path of [
   edit(path, (text) => {
     const pkg = JSON.parse(text)
     pkg.version = version
-    if (pkg.dependencies?.['@tecnosoul/live-audio-core']) {
-      pkg.dependencies['@tecnosoul/live-audio-core'] = version
+    if (pkg.dependencies?.['@tecnosoul/radio-player-core']) {
+      pkg.dependencies['@tecnosoul/radio-player-core'] = version
     }
     return JSON.stringify(pkg, null, 2) + '\n'
   })
 }
 
-edit('wordpress/live-audio-player/live-audio-player.php', (text) =>
+edit('wordpress/tecnosoul-radio-player/tecnosoul-radio-player.php', (text) =>
   text
     .replace(/^( \* Version: ).*$/m, `$1${version}`)
-    .replace(/(LIVE_AUDIO_PLAYER_VERSION = ')[^']*/, `$1${version}`)
+    .replace(/(TECNOSOUL_RADIO_PLAYER_VERSION = ')[^']*/, `$1${version}`)
 )
 
 for (const cwd of [root, new URL('src-capacitor/', root)]) {

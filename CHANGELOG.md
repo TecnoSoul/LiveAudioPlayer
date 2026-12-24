@@ -4,6 +4,12 @@ One version covers the app, the packages and the WordPress plugin.
 
 ## Unreleased
 
+### Changed
+- The project is now called TecnoSoul Radio Player (formerly LiveAudioPlayer). The shortcode is `[tecnosoul_radio_player]` and the tag is `<tecnosoul-radio-player>`. The old ones still work.
+- WordPress: the plugin folder changed, so WordPress sees a new plugin. Install it and delete the old one; the shortcodes on your pages keep working.
+- App: the Android `appId` is now the placeholder `com.example.radioplayer`. Set your own before publishing.
+- README organized by platform: app, WordPress and any website.
+
 ## 2.0.0 — 2026-12-23
 
 New direction: from a single Quasar app to a live stream player that can be reused in other projects. The app is now one of its forms, next to a framework-free core, a custom element and a WordPress plugin. Nothing changes for people who use the app.

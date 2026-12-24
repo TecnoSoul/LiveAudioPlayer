@@ -15,4 +15,4 @@ Ideas that are agreed but not started are in [ROADMAP.md](ROADMAP.md).
 
 ## Licensing of contributions
 
-A contribution is licensed like the folder it changes: MIT for `packages/` and `wordpress/live-audio-player/`, GPL-3.0 for the rest.
+A contribution is licensed like the folder it changes: MIT for `packages/` and `wordpress/tecnosoul-radio-player/`, GPL-3.0 for the rest.

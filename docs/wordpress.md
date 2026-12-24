@@ -1,9 +1,9 @@
 # WordPress plugin
 
-Build the zip with `npm run pack:wp` (it lands in `dist/live-audio-player.zip`), install it from Plugins → Add New → Upload, then use one shortcode per station (in Elementor, a Shortcode widget):
+Build the zip with `npm run pack:wp` (it lands in `dist/tecnosoul-radio-player.zip`), install it from Plugins → Add New → Upload, then use one shortcode per station (in Elementor, a Shortcode widget):
 
 ```
-[live_audio_player stream_url="https://host:port/mount" station_name="My Radio"]
+[tecnosoul_radio_player stream_url="https://host:port/mount" station_name="My Radio"]
 ```
 
 | Attribute | |
@@ -22,3 +22,7 @@ The stream URL is visible in the page source: do not use the shortcode for priva
 
 - Chrome on Android does not reconnect while the screen is off. Unattended playback on a phone needs a native app.
 - A stream that fails from the first play is retried 3 times and then shows an error. Once it has sounded, it is retried until stopped.
+
+## Coming from LiveAudioPlayer
+
+The plugin was called LiveAudioPlayer up to 2.0.0. WordPress sees this one as a different plugin: install and activate it, then deactivate and delete the old one. `[live_audio_player]` and `<live-audio-player>` still work, so existing pages need no changes.

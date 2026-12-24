@@ -1,7 +1,7 @@
 // Only one player sounds at a time: within the page through a shared Set, and
 // across tabs (or other copies of this bundle) through a BroadcastChannel.
 
-const CHANNEL_NAME = 'live-audio-player'
+const CHANNEL_NAME = 'tecnosoul-radio-player'
 const active = new Set()
 let channel = null
 

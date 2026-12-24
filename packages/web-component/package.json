@@ -1,7 +1,7 @@
 {
-  "name": "@tecnosoul/live-audio-player",
+  "name": "@tecnosoul/radio-player",
   "version": "2.0.0",
-  "description": "<live-audio-player> custom element for live audio streams",
+  "description": "<tecnosoul-radio-player> custom element for live audio streams",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -10,7 +10,7 @@
     "build": "node build.js"
   },
   "dependencies": {
-    "@tecnosoul/live-audio-core": "2.0.0"
+    "@tecnosoul/radio-player-core": "2.0.0"
   },
   "devDependencies": {
     "esbuild": "^0.25.0"
